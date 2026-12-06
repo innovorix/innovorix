@@ -23,7 +23,9 @@ Run attendance, admissions, fees, exams and campus operations from one workspace
 2. [Open Innovorix](https://innovorix.com/) and create an institute account. Follow the optional setup guide to create classes and invite your team.
 3. Give people the access they need. Teachers can work on their classes, office staff can manage accounts, and families can view their own records.
 
-In an upcoming release, a shared signup link will automatically apply an eligible promo code for your plan.
+In an upcoming release, a shared signup link will automatically apply an eligible promo code for your plan. Finance will put views, date filters and Add expense together at the top of the page. Staff will be able to review and correct timetable spreadsheets before importing them.
+
+Starter and Growth will have separate limits for active student and guardian logins. Institutes can keep student and guardian records after reaching these login limits.
 
 Availability varies by plan and institute settings. Use the live site to check current pricing, features, and mobile app availability.
 
